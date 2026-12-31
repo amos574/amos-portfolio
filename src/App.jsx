@@ -20,7 +20,7 @@ export default function App() {
     <div className="page">
       <header className="nav">
         <a href="#top" className="brand">
-          AMOS<span>.DEV</span>
+          Amos
         </a>
         <nav className="nav-links">
           <a href="#experience">Experience</a>
@@ -32,16 +32,19 @@ export default function App() {
 
       <main id="top" className="container">
         <section className="hero">
-          <p className="eyebrow">📍 {PROFILE.location}</p>
-          <h1>{PROFILE.name}</h1>
-          <p className="subtitle">{PROFILE.role}</p>
-          <p className="bio">{PROFILE.bio}</p>
-          <div className="actions">
-            <a href="#projects" className="btn primary">View Projects</a>
-            <a href={PROFILE.github} target="_blank" rel="noreferrer" className="btn">GitHub</a>
-            <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" className="btn">LinkedIn</a>
-            <a href={PROFILE.whatsapp} target="_blank" rel="noreferrer" className="btn">WhatsApp</a>
+          <div className="hero-copy">
+            <p className="eyebrow">📍 {PROFILE.location}</p>
+            <h1>{PROFILE.name}</h1>
+            <p className="subtitle">{PROFILE.role}</p>
+            <p className="bio">{PROFILE.bio}</p>
+            <div className="actions">
+              <a href="#projects" className="btn primary">View Projects</a>
+              <a href={PROFILE.github} target="_blank" rel="noreferrer" className="btn">GitHub</a>
+              <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" className="btn">LinkedIn</a>
+              <a href={PROFILE.whatsapp} target="_blank" rel="noreferrer" className="btn">WhatsApp</a>
+            </div>
           </div>
+          <img className="hero-photo" src="./profile.png" alt={`${PROFILE.name} profile`} />
         </section>
 
         <section id="experience" className="section">
